@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 8288308d-bd8a-4554-8393-e58ae4d1e19f
+
+localResources:
+  specs:
+    - ../ITCC14API_TominesAndFriends_Final.yaml
